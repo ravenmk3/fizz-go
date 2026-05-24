@@ -1,0 +1,36 @@
+# Binary
+/fizz-server
+/fizz-server.exe
+/cmd/fizz-server/fizz-server
+/cmd/fizz-server/fizz-server.exe
+
+# Test binary
+*.test
+
+# Output of go coverage
+*.out
+
+# Dependency directories
+vendor/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.code-workspace
+
+# Agent
+.claude
+.opencode
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Config (real config excluded, use configs/config-sample.yaml instead)
+configs/config.yaml

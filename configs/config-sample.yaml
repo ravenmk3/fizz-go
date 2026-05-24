@@ -1,0 +1,6 @@
+server:
+  port: 8080
+
+database:
+  driver: mysql
+  dsn: root:@tcp(localhost:3306)/fizz?charset=utf8mb4&parseTime=true&loc=Asia%2FShanghai
